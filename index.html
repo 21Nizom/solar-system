@@ -14,7 +14,6 @@
 }
 html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);cursor:none;font-family:'Share Tech Mono',monospace;color:#c8e6f0}
 
-/* ── CURSOR ── */
 #cRing{position:fixed;width:40px;height:40px;border:1.5px solid var(--cyan);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:width .18s,height .18s,border-color .18s;mix-blend-mode:screen}
 #cDot{position:fixed;width:5px;height:5px;background:var(--cyan);border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);box-shadow:0 0 8px var(--cyan),0 0 18px var(--cyan)}
 #cRing::before,#cRing::after{content:'';position:absolute;background:var(--cyan);opacity:.55}
@@ -23,11 +22,9 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);cursor:non
 #cRing.h{width:56px;height:56px;border-color:var(--gold);border-width:2px}
 #cDot.h{background:var(--gold);box-shadow:0 0 10px var(--gold)}
 
-/* ── CANVAS / SCENE ── */
 #bgCanvas{position:fixed;inset:0;z-index:0;pointer-events:none}
 #mainCanvas{position:fixed;inset:0;z-index:1}
 
-/* ── HUD TOP ── */
 .hud{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:flex-start;padding:16px 24px;background:linear-gradient(to bottom,rgba(0,0,15,.75),transparent);pointer-events:none}
 .hud-logo{font-family:'Orbitron',monospace;font-size:13px;font-weight:900;color:var(--cyan);letter-spacing:4px;text-shadow:0 0 20px var(--cyan)}
 .hud-logo span{color:rgba(0,229,255,.4)}
@@ -37,7 +34,6 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);cursor:non
 .blink{animation:bl 2s step-end infinite}.blink2{animation:bl 1.4s step-end infinite}
 @keyframes bl{50%{opacity:0}}
 
-/* ── INFO PANEL ── */
 #panel{
   position:fixed;top:50%;right:-400px;transform:translateY(-50%);
   width:340px;background:var(--panel);
@@ -69,7 +65,6 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);cursor:non
 #pDesc{font-size:11px;line-height:1.8;color:rgba(200,230,240,.65);margin:12px 0 18px;border-left:2px solid rgba(0,229,255,.2);padding-left:10px}
 .p-foot{font-size:9px;color:rgba(0,229,255,.25);letter-spacing:2px}
 
-/* ── CONTROLS ── */
 .speed-box{position:fixed;left:20px;bottom:72px;z-index:100;background:rgba(0,5,20,.88);border:1px solid rgba(0,229,255,.2);padding:12px 16px;backdrop-filter:blur(12px);width:165px}
 .s-lbl{font-size:9px;color:var(--cyan);letter-spacing:2px;opacity:.7;margin-bottom:8px}
 input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:2px;background:rgba(0,229,255,.15);outline:none}
